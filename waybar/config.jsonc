@@ -7,10 +7,11 @@
     ],
     "height": 26,
     "spacing": 0,
-    "margin": "4 0 0 0",
+    "margin": "0 0 0 0",
     "reload_style_on_change": true,
     "modules-left": [
         "sway/workspaces",
+        "wayfire/workspaces",
         "idle_inhibitor",
         "privacy",
         "sway/mode",
@@ -57,6 +58,25 @@
         "all-outputs": true,
         "warp-on-scroll": false,
         "format": "{icon}",
+        "format-icons": {
+            "1": "I",
+            "2": "II",
+            "3": "III",
+            "4": "IV",
+            "5": "V",
+            "6": "VI",
+            "7": "VII",
+            "8": "VIII",
+            "9": "IX",
+            "10": "X"
+        }
+    },
+    "wayfire/workspaces": {
+        "enable-bar-scroll": false,
+        "disable-scroll": false,
+        "all-outputs": true,
+        "format": "{icon}",
+        "current-only": true,
         "format-icons": {
             "1": "I",
             "2": "II",

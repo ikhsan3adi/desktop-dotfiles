@@ -27,6 +27,11 @@ if confirm "sway"; then
 fi
 echo
 
+if confirm "wayfire"; then
+    ln -s $(pwd)/wayfire ~/.config
+fi
+echo
+
 confirm "oh-my-posh" && ln -s $(pwd)/oh-my-posh ~/.config
 echo
 

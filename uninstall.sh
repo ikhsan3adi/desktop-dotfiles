@@ -30,7 +30,7 @@ if ! confirm "Continue with uninstall?"; then
 fi
 echo
 
-for name in alacritty fastfetch cava foot sway oh-my-posh mako waybar rofi; do
+for name in alacritty fastfetch cava foot sway wayfire oh-my-posh mako waybar rofi; do
     target="$HOME/.config/$name"
     if [ -L "$target" ] && linked_to_repo "$target"; then
         if confirm "Remove ~/.config/$name?"; then
