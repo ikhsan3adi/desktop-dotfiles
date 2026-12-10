@@ -160,12 +160,12 @@ tooltip label {
   border-right: 2px solid @accent;
 } */
 
- #workspaces button > * {
+#workspaces button > * {
   font-family: CaskaydiaCove Nerd Font;
 } 
 
 #workspaces button {
-  padding: 0 4;
+  padding: 0px 4px;
   min-width: 24px;
   background-color: @base;
   color: @text;
