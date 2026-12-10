@@ -1,4 +1,7 @@
-general.import = ["~/.config/alacritty/catppuccin-frappe.toml"]
+general.import = [
+  "~/.config/alacritty/catppuccin-frappe.toml",
+  # "~/.config/alacritty/catppuccin-latte.toml"
+]
 
 window = { opacity = 0.69, padding = { x = 8, y = 4 } }
 
