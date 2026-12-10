@@ -65,5 +65,9 @@
   {
     "key": "ctrl+alt+j ctrl+alt+p",
     "command": "jupyter.runFileInteractive"
+  },
+  {
+    "key": "ctrl+shift+c ctrl+shift+m",
+    "command": "editor.action.transformToCamelcase"
   }
 ]
