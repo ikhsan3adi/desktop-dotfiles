@@ -55,7 +55,8 @@ font pango:RecMonoCasual Nerd Font Propo Semibold 11.67
 exec $scaleS
 
 # wallpaper
-output * bg ~/Pictures/wallpapers/wallpaper_old.png fill
+# output * bg ~/Pictures/wallpapers/wallhaven-6l27v6_1920x1080.png fill
+output * bg ~/Pictures/wallpapers/wallhaven-vpp6d5.jpg fill
 
 # waybar
 exec $waybarS
