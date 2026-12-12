@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "position": "bottom",
+    "position": "top",
     "output": [
         "eDP-1"
         //, "DP-1"

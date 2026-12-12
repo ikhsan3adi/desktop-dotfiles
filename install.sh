@@ -29,6 +29,7 @@ echo
 
 if confirm "wayfire"; then
     ln -s $(pwd)/wayfire ~/.config
+    ln -s $(pwd)/wayfire/wf-shell.ini ~/.config
 fi
 echo
 
